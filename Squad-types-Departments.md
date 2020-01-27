@@ -9,8 +9,10 @@ In general, more specialised means they kill stuff better with more collateral. 
 
 - Grunts: Rank and file soldiers, highly trained.
 - Explosives experts: Both ranged and set explosives, will kill everything in rooms and probably damage everything else outside of them.
-- Flammenwerfer: High tech flamethrowers capable of melting steel off walls
-- Weird Tech: Electric guns, gravity guns, antimatter rifles. Overkill for most things, but some things require it.
+- Capture specialists: Sometimes things get out. Captures single creatures mostly unharmed
+- Escort teams: Move people to their destination safely, and sometimes forcibly.
+- Recon: Not a high amount of damage, but quick and not likely to get spotted.
+- Crowd Control: Specialising in less than lethal tactics, able to subdue large crowds.
 
 ## Engineering
 Skilled in fixing/maintaining established stuff, call on them to keep the lights on.
