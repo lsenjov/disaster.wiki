@@ -5,6 +5,7 @@ Departments often have a jack of all trades that can solve most basic problems, 
 ## Military
 Fairly obvious, they kill stuff. But how do they kill?
 In general, more specialised means they kill stuff better with more collateral. Higher tech means more killy with less collateral.
+(Needs more thought. There's no real specialists here. Maybe escort teams, snipers, or military police for crown control?)
 
 - Grunts: Rank and file soldiers, highly trained.
 - Explosives experts: Both ranged and set explosives, will kill everything in rooms and probably damage everything else outside of them.
@@ -36,6 +37,7 @@ The research complex is filled with all sorts of science, and sometimes science 
 
 ## Logistics
 A lot of the previous jobs require supplies of some variety. Logistics teams are specialised in keeping things running as smoothly as possible.
+Other departments can restock teams by exiting to an external staging point, and may not be needed for smaller complexes. They're absolutely required for large complexes.
 
 - Logistics team: Moves freight fast. Moves faster than most other squads, carries more.
 - MULE team. Moves not quite as fast, but carries a _lot_.
