@@ -48,3 +48,6 @@ An experimental combat biological specimen is on the loose. It's hostile.
 
 ## Virus on the loose
 A virus jumps containment and infects nearby personnel. 
+
+## Blood Ritual
+A cult is ritually sacrificing employees in an insane ritual, and needs to be stopped.
