@@ -7,7 +7,7 @@ Currently called disaster, this is a crisis management simulation on a Black Mes
 - Mostly Frantic: Players should be mostly busy, with occasional calm points and occasional extremely stressful moments
 - Point of Contact: Players are points of contacts between teams and each other. Information flow and situational understanding are their main tasks
 - Lack of information: The actual thing going wrong can vary wildly, and may have multiple things going wrong at a time. A zombie outbreak may require sealing off the place, a computer virus will require a more technological solution, and an otherworldly invasion yet a different one. Figuring out exactly what is happening is difficult.
-- Small, persistent teams to get attached to: Players will only have up to 10 teams (probably more like 6). Each time is specialised, has personality, and gets better over time (and between games). Losing a team should feel horrible. A team won't be lost easily, and will likely only be lost through gross negligence or forcing them into situations they really shouldn't be in (Computer techs trying to battle zombies, soldiers trying to repair an electrical fault)
+- Small, persistent teams to get attached to: Players will only have up to 10 teams (probably more like 6). Each team is specialised, has personality, and gets better over time (and between games). Losing a team should feel horrible. A team won't be lost easily, and will likely only be lost through gross negligence or forcing them into situations they really shouldn't be in (Computer techs trying to battle zombies, soldiers trying to repair an electrical fault)
 
 ## Game types
 - Recover: The facility is already boned, and you're coming in as a recovery force
